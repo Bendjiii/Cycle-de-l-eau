@@ -1,0 +1,6 @@
+{
+  "name": "Atelier du Cycle de l'Eau",
+  "description": "Application éducative interactive avec info-bulles et simulateur météo pour explorer toutes les étapes du cycle de l'eau.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
